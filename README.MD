@@ -40,6 +40,17 @@ $ pnpm install --production -g @beyonk/pino-logtail
 - `token` (required) — your logtail (or compatible) api token.
 - `endpoint` (optional) — a full URL (including `https://` scheme) for a dedicated ingesting host. When omitted, logs are sent to the default `https://in.logtail.com` endpoint.
 
+## GitHub Packages access
+
+Private `@beyonk/*` packages are hosted on GitHub Packages. To install this repo's dependencies, authenticate once per machine with the GitHub CLI:
+
+```sh
+gh auth refresh -h github.com -s read:packages
+npm config set //npm.pkg.github.com/:_authToken "$(gh auth token)"
+```
+
+This saves the token in your user `~/.npmrc`, which pnpm also reads. Never add it to this repo's `.npmrc`. If `gh` says you aren't logged in, run `gh auth login` first. If installs later fail with a 401, run the second command again.
+
 ## License
 
 [MIT License](https://antony.mit-license.org/)
