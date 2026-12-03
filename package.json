@@ -20,6 +20,14 @@
   ],
   "author": "",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beyonk/pino-logtail.git"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
+  },
   "dependencies": {
     "@logtail/node": "^0.1.10",
     "minimist": "^1.2.5",
@@ -39,7 +47,6 @@
     "sinon": "^19.0.2"
   },
   "packageManager": "pnpm@12.9.1",
-  "repository": "https://github.com/beyonk/pino-logtail.git",
   "devEngines": {
     "runtime": {
       "name": "node",
