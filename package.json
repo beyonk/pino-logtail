@@ -25,8 +25,7 @@
     "url": "git+https://github.com/beyonk/pino-logtail.git"
   },
   "publishConfig": {
-    "access": "public",
-    "registry": "https://registry.npmjs.org"
+    "access": "public"
   },
   "dependencies": {
     "@logtail/node": "^0.1.10",
